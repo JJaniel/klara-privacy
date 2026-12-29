@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Klara: Minimal Desk Clock</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --card: #12151c;
+      --border: #232a36;
+      --text: #f2f4f8;
+      --muted: #9aa4b2;
+      --accent: #7aaaf2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+    }
+    h1 { margin-top: 0; font-size: 28px; font-weight: 600; letter-spacing: -0.02em; }
+    h2 { margin-top: 28px; font-size: 17px; color: var(--accent); font-weight: 600; }
+    p, li { color: #d5dce6; font-size: 15px; }
+    .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 24px; }
+    a { color: var(--accent); }
+    code { background: #1c222e; padding: 2px 6px; border-radius: 6px; font-size: 13.5px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>App:</strong> Klara: Minimal Desk Clock (<code>com.klara.deskclock</code>)<br />
+      <strong>Effective Date:</strong> December 23, 2026<br />
+      <strong>Contact:</strong> <a href="mailto:ammachika.labs@gmail.com">ammachika.labs@gmail.com</a>
+    </p>
+
+    <p>
+      Klara: Minimal Desk Clock ("Klara"), developed by Ammachika Labs, is built for calm simplicity and strict respect for your privacy.
+      Klara contains <strong>zero</strong> advertisements or analytics SDKs, requires no user account, and processes all focus and usage insights strictly on your device.
+    </p>
+
+    <h2>1. Information We Access &amp; Why</h2>
+    <ul>
+      <li>
+        <strong>App Usage Access (<code>PACKAGE_USAGE_STATS</code>) — Optional, On-Device Only:</strong>
+        If you explicitly grant Android Usage Access inside Klara's Attention Health dashboard, Klara reads local app foreground durations solely to categorize where your phone time goes (e.g., Social, Video, Messaging, Focus) and display personal habit charts on your screen. Usage history never leaves your device and is never sent to any server.
+      </li>
+      <li>
+        <strong>Focus Sessions &amp; Pickup Rhythm — On-Device Only:</strong>
+        Klara records local timestamps of phone-free desk sessions and screen unlocks/pickups solely to calculate your Daily, Weekly, and Monthly Attention Health score and ambient aura state.
+      </li>
+      <li>
+        <strong>Approximate (Coarse) Location — Optional:</strong>
+        If you explicitly enable live weather and grant location permission, Klara reads your approximate latitude and longitude solely to fetch the current local temperature from the open-source <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">Open-Meteo</a> weather API. Coordinates are never logged or stored on any server. You may decline location permission and use Klara completely offline or with a manual temperature.
+      </li>
+      <li>
+        <strong>Motion, Proximity &amp; Ambient Light Sensors — On-Device Only:</strong>
+        When Auto Desk &amp; Stand Mode is enabled, Klara reads local accelerometer, gyroscope, and proximity sensors strictly on-device to detect when your phone sits motionless on a desk or stand (and to return Klara to the background when picked up). Sensor values never leave your device.
+      </li>
+      <li>
+        <strong>Next System Alarm Time — On-Device Only:</strong>
+        Klara reads the next scheduled alarm timestamp from Android's local <code>AlarmManager</code> solely to display it on the clock face.
+      </li>
+    </ul>
+
+    <h2>2. Data Storage &amp; Retention</h2>
+    <p>
+      All preferences (design, Hour/Minute colors, orientation, cached temperature, literary quote settings, and local focus/pickup history) are stored locally on your device in Android <code>SharedPreferences</code>. Uninstalling Klara removes all stored data.
+    </p>
+
+    <h2>3. Third-Party Services</h2>
+    <p>
+      When optional live weather is enabled, Klara makes a direct HTTPS request to Open-Meteo (<code>api.open-meteo.com</code>). No ad networks, trackers, or third-party analytics SDKs are included.
+    </p>
+
+    <h2>4. Contact</h2>
+    <p>
+      Questions or support requests: <a href="mailto:ammachika.labs@gmail.com">ammachika.labs@gmail.com</a>.
+    </p>
+  </main>
+</body>
+</html>
